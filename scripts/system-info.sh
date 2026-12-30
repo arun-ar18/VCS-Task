@@ -16,3 +16,4 @@ echo ""
 echo "Git Branching and Merging Practice"
 
 echo "================================"
+echo "Main Branch Update"
