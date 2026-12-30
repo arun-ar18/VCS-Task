@@ -23,3 +23,4 @@ echo "Git Rebase Practice"
 
 echo "================================"
 ```
+echo "Git Stash Practice"
