@@ -1,3 +1,4 @@
+```bash
 #!/bin/bash
 
 echo "================================"
@@ -14,5 +15,12 @@ uname -s
 
 echo ""
 echo "Git Branching and Merging Practice"
+echo "================================"
+
+echo ""
+echo "Main Branch Update"
+echo "Git Rebase Practice"
 
 echo "================================"
+```
+echo "Git Stash Practice"
